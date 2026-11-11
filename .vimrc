@@ -104,12 +104,13 @@ let g:ctrlp_max_files         = 0
 "
 nnoremap <silent><nowait> <leader>dc <plug>VimspectorContinue
 nnoremap <silent><nowait> <leader>db <plug>VimspectorToggleBreakpoint
-nnoremap <silent><nowait> <leader>dn <plug>VimspectorStepOver
-nnoremap <silent><nowait> <leader>ds <plug>VimspectorStepInto
+nnoremap <silent><nowait> <leader>ds <plug>VimspectorStepOver
+nnoremap <silent><nowait> <leader>dn <plug>VimspectorStepInto
 nnoremap <silent><nowait> <leader>dr <plug>VimspectorRunToCursor
 nnoremap <silent><nowait> <leader>dx :VimspectorReset<enter>
 nnoremap <silent><nowait> <leader>di <plug>VimspectorUpFrame
 nnoremap <silent><nowait> <leader>do <plug>VimspectorDownFrame
+nnoremap <silent><nowait> <leader>dk <Plug>VimspectorBalloonEval
 "
 " End Configuring vimspector
 
