@@ -303,7 +303,7 @@ autocmd FileType text
       \ | setlocal syntax=markdown
 
 " (configure settings for code files)
-autocmd FileType cpp,cs,ps1 
+autocmd FileType cpp,cs,ps1,typescriptreact,typescript
       \   setlocal signcolumn=yes
       \ | setlocal foldmethod=syntax
       \ | setlocal foldlevel=10
