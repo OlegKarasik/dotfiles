@@ -22,6 +22,9 @@ if (Test-Path -Path "$env:USERPROFILE\vimfiles\after\ftplugin\markdown.vim" -Pat
 if (Test-Path -Path "$env:USERPROFILE\vimfiles\after\syntax\markdown.vim" -PathType Leaf) {
   Remove-Item -Path "$env:USERPROFILE\vimfiles\after\syntax\markdown.vim" -Force;
 }
+if (Test-Path -Path "$env:USERPROFILE\vimfiles\after\syntax\ps1.vim" -PathType Leaf) {
+  Remove-Item -Path "$env:USERPROFILE\vimfiles\after\syntax\ps1.vim" -Force;
+}
 if (Test-Path -Path "$env:USERPROFILE\vimfiles\vimrc" -PathType Leaf) {
   Remove-Item -Path "$env:USERPROFILE\vimfiles\vimrc" -Force;
 }

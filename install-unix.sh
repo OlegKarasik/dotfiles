@@ -26,6 +26,9 @@ fi
 if [ ! -f "$HOME/.vim/after/syntax/markdown.vim" ]; then
   ln -sf "$SOURCE/.vim/after/syntax/markdown.vim" "$HOME/.vim/after/syntax/markdown.vim"
 fi
+if [ ! -f "$HOME/.vim/after/syntax/ps1.vim" ]; then
+  ln -sf "$SOURCE/.vim/after/syntax/ps1.vim" "$HOME/.vim/after/syntax/ps1.vim"
+fi
 if [ ! -f "$HOME/.vimrc" ]; then
   ln -sf "$SOURCE/.vimrc" "$HOME/.vimrc"
 fi
