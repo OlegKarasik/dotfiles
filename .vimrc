@@ -163,11 +163,9 @@ function! s:on_lsp_buffer_enabled() abort
   nnoremap <buffer><silent><nowait>       [w          <plug>(lsp-previous-warning)
   nnoremap <buffer><silent><nowait>       ]w          <plug>(lsp-next-warning)
   nnoremap <buffer><silent><nowait>       <C-S>       :LspSignatureHelp<enter>
-  nnoremap <buffer><silent><nowait>       <C-L>       <plug>(lsp-float-close)
   nnoremap <buffer><silent><nowait><expr> <C-J>       lsp#scroll(+4)
   nnoremap <buffer><silent><nowait><expr> <C-K>       lsp#scroll(-4)
   inoremap <buffer><silent><nowait>       <C-S>       <C-O>:LspSignatureHelp<enter>
-  "inoremap <buffer><silent><nowait>       <C-L>       <Plug>(lsp-float-close)
   inoremap <buffer><silent><nowait><expr> <C-J>       lsp#scroll(+4)
   inoremap <buffer><silent><nowait><expr> <C-K>       lsp#scroll(-4)
 endfunction
