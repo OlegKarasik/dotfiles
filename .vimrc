@@ -97,6 +97,22 @@ augroup END
 let g:ctrlp_working_path_mode = ''
 let g:ctrlp_custom_ignore     = '\v[\/](\.(git|hg|svn)|build|node_modules|bin|obj)$'
 let g:ctrlp_max_files         = 0
+
+if executable('ag')
+  set grepprg=ag\ --nogroup\ --nocolor\ --vimgrep
+  set grepformat=%f:%l:%c:%m
+
+  let g:ctrlp_user_command = 'ag %s -l --nocolor --hidden 
+        \ --ignore .git 
+        \ --ignore hg 
+        \ --ignore svn 
+        \ --ignore build 
+        \ --ignore node_modules 
+        \ --ignore bin 
+        \ --ignore obj 
+        \ -g ""'
+  let g:ctrlp_use_caching  = 0
+endif
 "
 " End Configuring CTRL-P
 
