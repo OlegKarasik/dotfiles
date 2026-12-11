@@ -158,6 +158,8 @@ function! s:on_lsp_buffer_enabled() abort
   nnoremap <buffer><silent><nowait>       <leader>qa  <plug>(lsp-code-action-float)
   nnoremap <buffer><silent><nowait>       <leader>dl  <plug>(lsp-document-diagnostics)
   nnoremap <buffer><silent><nowait>       <leader>ss  <plug>(lsp-workspace-symbol-search)
+  nnoremap <buffer><silent><nowait>       [r          <plug>(lsp-previous-hint)
+  nnoremap <buffer><silent><nowait>       ]r          <plug>(lsp-next-hint)
   nnoremap <buffer><silent><nowait>       [e          <plug>(lsp-previous-error)
   nnoremap <buffer><silent><nowait>       ]e          <plug>(lsp-next-error)
   nnoremap <buffer><silent><nowait>       [w          <plug>(lsp-previous-warning)
@@ -267,8 +269,8 @@ let g:lsp_popup_borderchars = ['─', '│', '─', '│', '┌', '┐', '┘', 
 "
 " (basic commands)
 "
-command! Cnext try | cnext | catch | cfirst | catch | endtry
-command! Cprev try | cprev | catch | clast  | catch | endtry
+command! Cnext if !empty(getqflist()) | try | cnext | catch | cfirst | catch | endtry | endif
+command! Cprev if !empty(getqflist()) | try | cprev | catch | clast  | catch | endtry | endif
 
 "
 " (basic mappings)
